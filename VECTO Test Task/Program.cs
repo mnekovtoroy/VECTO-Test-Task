@@ -4,8 +4,12 @@ using VECTO_Test_Task.Image;
 using VECTO_Test_Task.Plugins;
 
 //This would be done during startup to configure what plugins are available
-string json = File.ReadAllText("C:\\Users\\User\\source\\repos\\VECTO Test Task\\VECTO Test Task\\config.json");
+string json = File.ReadAllText("config.json");
 var config = JsonSerializer.Deserialize<RootConfig>(json);
+if (config == null)
+{
+    throw new Exception("Failed to load configuration.");
+}
 
 var pluginManager = new PluginManager();
 pluginManager.LoadPlugins(config.Plugins);

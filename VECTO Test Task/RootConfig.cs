@@ -4,6 +4,6 @@ namespace VECTO_Test_Task
 {
     public class RootConfig
     {
-        public List<PluginConfig> Plugins { get; set; }
+        public required List<PluginConfig> Plugins { get; set; }
     }
 }

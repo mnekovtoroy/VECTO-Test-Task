@@ -13,8 +13,7 @@ namespace VECTO_Test_Task.Plugins
                 Type? type = Type.GetType(cfg.Class);
                 if (type == null)
                 {
-                    Console.WriteLine($"[ERROR] Cannot find class {cfg.Class}");
-                    continue;
+                    throw new Exception($"Plugin class {cfg.Class} not found.");
                 }
 
                 var plugin = (IPlugin?)Activator.CreateInstance(type);
