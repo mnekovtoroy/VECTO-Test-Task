@@ -1,0 +1,12 @@
+{
+	"Plugins": [
+		{
+			"Name": "Resize",
+			"Class": "VECTO_Test_Task.Plugins.ResizePlugin"
+		},
+		{
+			"Name": "Blur",
+			"Class": "VECTO_Test_Task.Plugins.BlurPlugin"
+		}
+	]
+}
